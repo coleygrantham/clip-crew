@@ -7,7 +7,7 @@ Paste a GTA 6 stream, get captioned vertical Shorts in a library, ready to downl
 Open Claude Code or Codex in an empty folder and paste this:
 
 ```
-Clone https://github.com/coulditbecoley/clip-crew and follow its AGENTS.md to install it, run the self-checks, start it and open it in my browser.
+Clone https://github.com/coleygrantham/clip-crew and follow its AGENTS.md to install it, run the self-checks, start it and open it in my browser.
 ```
 
 The agent installs what is missing, checks that it works and starts it for you.
